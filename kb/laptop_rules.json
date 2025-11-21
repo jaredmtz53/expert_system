@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": ["portable", "long_battery", "budget_high"],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+
+  {
+    "name": "Gaming Laptop High Budget",
+    "if": ["needs_gaming", "budget_high"],
+    "then": "recommend:gaming_laptop",
+    "priority": 4
+  },
+
+  {
+    "name": "Budget Gaming Laptop",
+    "if": ["needs_gaming", "budget_low"],
+    "then": "recommend:budget_gaming_laptop",
+    "priority": 3
+  },
+
+  {
+    "name": "Workstation High Budget",
+    "if": ["needs_workstation", "budget_high"],
+    "then": "recommend:workstation_laptop",
+    "priority": 5
+  },
+
+  {
+    "name": "Workstation Low Budget",
+    "if": ["needs_workstation", "budget_low"],
+    "then": "recommend:budget_workstation_laptop",
+    "priority": 3
+  },
+
+  {
+    "name": "Premium 2-in-1 Convertible",
+    "if": ["wants_2in1", "portable", "budget_high"],
+    "then": "recommend:premium_convertible",
+    "priority": 4
+  },
+
+  {
+    "name": "Budget Convertible",
+    "if": ["wants_2in1", "budget_low"],
+    "then": "recommend:budget_convertible",
+    "priority": 2
+  },
+
+  {
+    "name": "Chromebook",
+    "if": ["basic_use", "budget_low", "long_battery"],
+    "then": "recommend:chromebook",
+    "priority": 2
+  },
+
+  {
+    "name": "Budget Student Laptop",
+    "if": ["basic_use", "budget_low", "portable"],
+    "then": "recommend:budget_student_laptop",
+    "priority": 2
+  },
+
+  {
+    "name": "Desktop Replacement Workstation",
+    "if": ["needs_workstation"],
+    "then": "recommend:desktop_replacement_workstation",
+    "priority": 1
+  }
+]
